@@ -1,0 +1,232 @@
+
+
+.container{
+  max-width: 800px;
+  margin: auto;
+  padding: 0 12px;
+}
+.content__card {
+display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  flex-wrap: wrap;
+}
+.content_img {
+ order: -1;
+  flex: 0 0 420px;
+}
+
+.content__card-details {
+   flex: 1 1 240px;
+  min-width: 120px;
+  padding: 10px;
+}
+
+.content__card img{
+  width: 100%;
+  height: 300px;
+  max-width: 550px;
+  border-radius: 5px;
+  display: block;
+}
+
+
+
+.content_img:hover{
+  transform: scale(1.05);
+}
+/* ====== Layout: two sidebars ====== */
+.asids{
+  display: flex;
+  flex-direction: row;
+
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.sidebar_left,
+.sidebar_right{
+  flex: 1;
+  min-width: 280px;
+}
+
+/* ====== Shared aside sections ====== */
+.sidebar_left__section,
+.sidebar_right__section{
+  position: sticky;
+  top: 16px;
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.sidebar_left__section h2,
+.sidebar_right__section h2{
+  margin: 0 0 14px;
+  font-size: 18px;
+}
+
+/* ====== Cards (Recent + Popular) ====== */
+.card{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid rgba(0,0,0,0.06);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+  margin-bottom: 12px;
+}
+
+.card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.10);
+}
+
+.card img{
+  width: 120px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex: 0 0 auto;
+}
+
+
+.card__content h3{
+  margin: 0 0 6px;
+  font-size: 15px;
+}
+
+.card__content p{
+  margin: 0 0 10px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: rgba(0,0,0,0.7);
+}
+
+.card__content a{
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.12);
+}
+
+.card__content a:hover{
+  border-color: rgba(0,0,0,0.25);
+}
+
+/* ====== Subscribe ====== */
+.subscribe{
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+}
+
+.subscribe form{
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.subscribe input{
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.14);
+  outline: none;
+}
+
+.subscribe input:focus{
+  border-color: rgba(0,0,0,0.3);
+}
+
+.subscribe button{
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0,0,0,0.12);
+  background: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.subscribe button:hover{
+  border-color: rgba(0,0,0,0.25);
+}
+
+/* ====== Categories ====== */
+.categories{
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border: 1px solid rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+}
+
+.categories ul{
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+
+.categories li + li{
+  margin-top: 8px;
+}
+
+.categories a{
+  text-decoration: none;
+  font-size: 14px;
+  color: rgba(0,0,0,0.75);
+}
+
+.categories a:hover{
+  text-decoration: underline;
+}
+
+/* ====== Mobile responsive ====== */
+@media (max-width: 800px){
+  .asids{
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .sidebar_left,
+  .sidebar_right{
+    width: 100%;
+    min-width: 0;        /* مهم */
+  }
+
+  .sidebar_left__section,
+  .sidebar_right__section{
+    position: static;
+    width: 100%;
+  }
+}
+
+@media (max-width: 800px){
+  .content_img{
+     flex: 1 1 100%;
+  }
+  .content__card-details{
+    flex: 1 1 100%;
+  }
+  .content__card img{
+    max-width: 100%;
+    height: 400px;
+ }
+}
+
+

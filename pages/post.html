@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../styles/post-style.css">
+  <title>Document</title>
+  <script type="module" src="../js/post.js"></script>
+</head>
+<body>
+ <div class="container">
+      <div class="content__card">
+        <div class="content__card-details">
+          <h1>Featured Post</h1>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione ducimus repellat nemo at possimus maiores magnam amet beatae...</p>
+        </div>
+        <div class="content_img">
+          <img src="https://picsum.photos/200/300" alt="Blog Post Image">
+        </div>
+      </div>
+
+ <main class="container">
+    <article id="postRoot"></article>
+    <p id="postError" class="error" role="alert" hidden></p>
+  </main>
+      <div class="asids">
+        <div class="sidebar_left">
+          <aside class="sidebar_left__section">
+            <h2>Recent Posts</h2>
+
+            <!-- <div class="card">
+              <img src="https://picsum.photos/200/300" alt="Post Image">
+              <div class="card__content">
+                <h3>Post Title 1</h3>
+                <p>Brief description of the post content.</p>
+                <a href="post.html">Read More</a>
+              </div>
+            </div> -->
+           <div id="recentPosts">
+              </div>
+          </aside>
+        </div>
+
+        <div class="sidebar_right">
+          <aside class="sidebar_right__section">
+
+            <div class="subscribe">
+              <h2>Subscribe</h2>
+              <form action="#">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+              </form>
+            </div>
+
+            <div class="categories">
+              <h2>Categories</h2>
+              <ul>
+                <li><a href="#">Category 1</a></li>
+                <li><a href="#">Category 2</a></li>
+                <li><a href="#">Category 3</a></li>
+              </ul>
+            </div>
+
+            <div class="popular-posts">
+              <h2>Popular Posts</h2>
+              <!-- <div class="card">
+                <img src="https://picsum.photos/200/300" alt="Popular Post Image">
+                <div class="card__content">
+                  <h3>Popular Post Title</h3>
+                  <a href="post.html">Read More</a>
+                </div> -->
+              <div id="popularPosts">
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+</body>
+</html>

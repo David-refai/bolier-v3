@@ -1,0 +1,162 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+
+a{
+  color: #333;
+  text-decoration: none;
+}
+.container {
+  width: 100%;
+  /* margin: auto; */
+  padding: 0 20px;
+}
+.container__title{
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 16px;
+  padding: 12px ;
+}
+
+
+.nav {
+  position: fixed;
+  display: flex;
+  width: 100%;
+
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  top: 0;
+  height: 60px;
+box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 0 20px;
+  z-index: 10000000;
+}
+
+
+
+.nav__logo{
+  order: -1;
+  color: #fff;
+  font-size: 24px;
+  margin-right: auto;
+}
+.nav__links{
+  display: flex;
+  gap: 20px;
+}
+.nav ul{
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.nav__links a{
+  color: #333;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 10px;
+}
+.nav__links a:hover{
+  background-color: #161616;
+  color: #ffffff;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+}
+
+.contact{
+  padding: 40px 0;
+}
+
+.contact__header{
+  margin-bottom: 16px;
+}
+
+.contact__subtitle{
+  color: #333;
+  margin: 6px 0 0;
+}
+
+.contact__form{
+  background: #fff;
+  border: 1px solid rgba(0,0,0,.1);
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.field{
+  display: grid;
+  gap: 6px;
+}
+
+.field--full{
+  grid-column: 1 / -1;
+}
+
+label{
+  font-weight: 700;
+}
+
+input, select, textarea{
+  width: 100%;
+  min-height: 44px; /* click target */
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.2);
+  font: inherit;
+}
+
+textarea{
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact__actions{
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn{
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,.2);
+  background: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.contact__hint{
+  margin: 0;
+  color: #333;
+}
+
+/* WCAG focus */
+:focus-visible{
+  outline: 3px solid #1a73e8;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px){
+  .contact__form{
+    grid-template-columns: 1fr;
+  }
+}
