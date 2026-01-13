@@ -58,12 +58,10 @@ display: flex;
 .sidebar_left__section,
 .sidebar_right__section{
   position: sticky;
-  top: 16px;
+  margin-top: 20px;
+  width: 100%;
   background: #fff;
-  border: 1px solid rgba(0,0,0,0.08);
-  border-radius: 12px;
   padding: 16px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
 }
 
 .sidebar_left__section h2,
@@ -92,7 +90,7 @@ display: flex;
 }
 
 .card img{
-  width: 120px;
+  width: 140px;
   height: 140px;
   object-fit: cover;
   border-radius: 10px;
