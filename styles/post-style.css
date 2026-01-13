@@ -33,7 +33,22 @@ display: flex;
   border-radius: 5px;
   display: block;
 }
+.stars{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  line-height: 1;
+  margin: 6px 0 10px;
+}
 
+.stars__num{
+  font-size: 0.9rem;
+  color: #333;
+}
+.stars__star{
+  color: #f5a623;
+}
 
 
 .content_img:hover{

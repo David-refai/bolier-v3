@@ -17,7 +17,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post1/800/500",
     imageAlt: "Students walking on campus",
     isFeatured: true,
-    isPopular: false
+    isPopular: false,
+    rate: 3.5
   },
   {
     id: "2",
@@ -36,7 +37,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post2/800/500",
     imageAlt: "Notebook and laptop on a desk",
     isFeatured: true,
-    isPopular: false
+    isPopular: false,
+    rate: 3.2
   },
   {
     id: "3",
@@ -55,7 +57,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post3/800/500",
     imageAlt: "Highlighter and notes on a table",
     isFeatured: false,
-  isPopular: true
+  isPopular: true,
+    rate: 4.2
   },
   {
     id: "4",
@@ -74,7 +77,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post4/800/500",
     imageAlt: "People talking at a student event",
     isFeatured: false,
-  isPopular: true
+  isPopular: true,
+    rate: 4.8
   },
   {
     id: "5",
@@ -95,7 +99,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post5/800/500",
     imageAlt: "Laptop with a task board on screen",
     isFeatured: false,
-  isPopular: true
+  isPopular: true,
+    rate: 4.6
   },
   {
     id: "6",
@@ -115,7 +120,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post6/800/500",
     imageAlt: "Diagram showing client and server communication",
     isFeatured: false,
-  isPopular: true
+  isPopular: true,
+    rate: 4.9
   },
   {
     id: "7",
@@ -135,7 +141,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post7/800/500",
     imageAlt: "Code editor with highlighted error",
     isFeatured: true,
-  isPopular: false
+  isPopular: false,
+    rate: 3.3
   },
   {
     id: "8",
@@ -154,7 +161,8 @@ export const posts = [
     image: "https://picsum.photos/seed/post8/800/500",
     imageAlt: "A microphone on a small stage",
     isFeatured: true,
-  isPopular: false
+  isPopular: false,
+    rate: 4.0
   }
 ];
 export const recentPosts = posts.slice(0, 3);
